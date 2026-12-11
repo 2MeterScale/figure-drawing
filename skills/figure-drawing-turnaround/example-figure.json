@@ -1,0 +1,455 @@
+{
+ "_about": [
+  "Example figure, 6.5 heads, relaxed stand with the weight on HER RIGHT leg (contrapposto).",
+  "Units: head heights. x + = her LEFT (viewer's right in the front view), y up from the sole, z + = her front.",
+  "Limb radii are [half-width side to side, half-depth front to back] at each end; a limb with no radii is a centre line.",
+  "Mass tilt is degrees in the front view, + = her left side up.",
+  "Right hip up, right shoulder down (shoulders 6.6 deg, hips 6.9 deg); neck pit plumb over the right ankle; free left knee bent forward, heel lifted 0.02.",
+  "Arms differ: right hangs with a 15 deg elbow bend; left hand is in the coat pocket, elbow out and back (about 48 deg)."
+ ],
+ "name": "example",
+ "heads": 6.5,
+ "support": "r",
+ "plumb": "neck_pit",
+ "joints": {
+  "crown": [
+   -0.07,
+   6.5,
+   0.0
+  ],
+  "head_c": [
+   -0.08,
+   6.0,
+   0.04
+  ],
+  "chin": [
+   -0.09,
+   5.5,
+   0.3
+  ],
+  "skull_base": [
+   -0.08,
+   5.64,
+   -0.04
+  ],
+  "neck_base": [
+   -0.08,
+   5.1,
+   -0.08
+  ],
+  "neck_pit": [
+   -0.09,
+   5.12,
+   0.12
+  ],
+  "r_shoulder": [
+   -0.63,
+   5.05,
+   -0.02
+  ],
+  "l_shoulder": [
+   0.49,
+   5.18,
+   -0.02
+  ],
+  "chest_c": [
+   -0.04,
+   4.62,
+   -0.06
+  ],
+  "waist": [
+   -0.06,
+   4.12,
+   -0.06
+  ],
+  "pelvis_c": [
+   -0.12,
+   3.42,
+   -0.04
+  ],
+  "r_hip": [
+   -0.44,
+   3.37,
+   0.0
+  ],
+  "l_hip": [
+   0.22,
+   3.29,
+   0.0
+  ],
+  "r_knee": [
+   -0.27,
+   1.7,
+   0.04
+  ],
+  "r_ankle": [
+   -0.1,
+   0.2,
+   -0.02
+  ],
+  "l_ankle": [
+   0.5,
+   0.22,
+   0.3
+  ],
+  "l_knee": [
+   0.415,
+   1.716,
+   0.491
+  ],
+  "r_toe": [
+   -0.258,
+   0.04,
+   0.723
+  ],
+  "r_heel": [
+   -0.09,
+   0.05,
+   -0.19
+  ],
+  "l_toe": [
+   0.758,
+   0.041,
+   1.01
+  ],
+  "l_heel": [
+   0.53,
+   0.071,
+   0.131
+  ],
+  "r_wrist": [
+   -0.856,
+   3.145,
+   -0.099
+  ],
+  "r_elbow": [
+   -0.801,
+   4.059,
+   -0.191
+  ],
+  "r_hand_tip": [
+   -0.87,
+   2.426,
+   -0.056
+  ],
+  "l_wrist": [
+   0.472,
+   3.429,
+   0.221
+  ],
+  "l_elbow": [
+   0.805,
+   4.215,
+   -0.122
+  ],
+  "l_hand_tip": [
+   0.291,
+   2.741,
+   0.112
+  ]
+ },
+ "limbs": [
+  {
+   "from": "r_shoulder",
+   "to": "r_elbow",
+   "r_from": [
+    0.14,
+    0.15
+   ],
+   "r_to": [
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "from": "r_elbow",
+   "to": "r_wrist",
+   "r_from": [
+    0.12,
+    0.1
+   ],
+   "r_to": [
+    0.08,
+    0.055
+   ]
+  },
+  {
+   "from": "r_wrist",
+   "to": "r_hand_tip",
+   "r_from": [
+    0.1,
+    0.04
+   ],
+   "r_to": [
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "from": "r_hip",
+   "to": "r_knee",
+   "r_from": [
+    0.29,
+    0.3
+   ],
+   "r_to": [
+    0.15,
+    0.16
+   ]
+  },
+  {
+   "from": "r_knee",
+   "to": "r_ankle",
+   "r_from": [
+    0.16,
+    0.18
+   ],
+   "r_to": [
+    0.085,
+    0.1
+   ]
+  },
+  {
+   "from": "r_ankle",
+   "to": "r_toe",
+   "r_from": [
+    0.1,
+    0.12
+   ],
+   "r_to": [
+    0.11,
+    0.04
+   ]
+  },
+  {
+   "from": "r_heel",
+   "to": "r_ankle",
+   "r_from": [
+    0.07,
+    0.06
+   ],
+   "r_to": [
+    0.09,
+    0.09
+   ]
+  },
+  {
+   "from": "l_shoulder",
+   "to": "l_elbow",
+   "r_from": [
+    0.14,
+    0.15
+   ],
+   "r_to": [
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "from": "l_elbow",
+   "to": "l_wrist",
+   "r_from": [
+    0.12,
+    0.1
+   ],
+   "r_to": [
+    0.08,
+    0.055
+   ]
+  },
+  {
+   "from": "l_wrist",
+   "to": "l_hand_tip",
+   "r_from": [
+    0.1,
+    0.04
+   ],
+   "r_to": [
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "from": "l_hip",
+   "to": "l_knee",
+   "r_from": [
+    0.29,
+    0.3
+   ],
+   "r_to": [
+    0.15,
+    0.16
+   ]
+  },
+  {
+   "from": "l_knee",
+   "to": "l_ankle",
+   "r_from": [
+    0.16,
+    0.18
+   ],
+   "r_to": [
+    0.085,
+    0.1
+   ]
+  },
+  {
+   "from": "l_ankle",
+   "to": "l_toe",
+   "r_from": [
+    0.1,
+    0.12
+   ],
+   "r_to": [
+    0.11,
+    0.04
+   ]
+  },
+  {
+   "from": "l_heel",
+   "to": "l_ankle",
+   "r_from": [
+    0.07,
+    0.06
+   ],
+   "r_to": [
+    0.09,
+    0.09
+   ]
+  },
+  {
+   "from": "neck_base",
+   "to": "skull_base",
+   "r_from": [
+    0.15,
+    0.15
+   ],
+   "r_to": [
+    0.14,
+    0.14
+   ]
+  },
+  {
+   "from": "pelvis_c",
+   "to": "waist"
+  },
+  {
+   "from": "waist",
+   "to": "chest_c"
+  },
+  {
+   "from": "chest_c",
+   "to": "neck_base"
+  },
+  {
+   "from": "r_shoulder",
+   "to": "l_shoulder"
+  },
+  {
+   "from": "r_hip",
+   "to": "l_hip"
+  },
+  {
+   "from": "neck_base",
+   "to": "r_shoulder"
+  },
+  {
+   "from": "neck_base",
+   "to": "l_shoulder"
+  }
+ ],
+ "masses": [
+  {
+   "name": "head",
+   "center": [
+    -0.08,
+    6.0,
+    0.04
+   ],
+   "radii": [
+    0.36,
+    0.5,
+    0.44
+   ],
+   "tilt": 3
+  },
+  {
+   "name": "rib cage",
+   "center": [
+    -0.04,
+    4.62,
+    -0.06
+   ],
+   "radii": [
+    0.46,
+    0.58,
+    0.36
+   ],
+   "tilt": 4
+  },
+  {
+   "name": "pelvis",
+   "center": [
+    -0.12,
+    3.42,
+    -0.04
+   ],
+   "radii": [
+    0.6,
+    0.36,
+    0.4
+   ],
+   "tilt": -5
+  }
+ ],
+ "landmarks": [
+  [
+   "crown",
+   6.5
+  ],
+  [
+   "eyes",
+   5.98
+  ],
+  [
+   "chin",
+   5.5
+  ],
+  [
+   "shoulders",
+   5.12
+  ],
+  [
+   "nipples",
+   4.71
+  ],
+  [
+   "waist",
+   4.15
+  ],
+  [
+   "navel",
+   3.93
+  ],
+  [
+   "crotch / wrists",
+   3.14
+  ],
+  [
+   "fingertips",
+   2.45
+  ],
+  [
+   "knees",
+   1.7
+  ],
+  [
+   "ankles",
+   0.2
+  ],
+  [
+   "sole",
+   0.0
+  ]
+ ]
+}
