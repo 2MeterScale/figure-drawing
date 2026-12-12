@@ -6,6 +6,8 @@ Agent skills (Agent Skills format; works in Claude Code, Codex CLI, Gemini CLI, 
 
 Each folder under `skills/` is one skill (a `SKILL.md`). Install all nine side by side in one skills directory, because the skills point to each other by name. Keep the real files in one place and link to them.
 
+Tested in Claude Code. The other tools in this table read the same format; their paths were checked against each tool's docs, not run.
+
 | Harness | Project | User |
 |---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
