@@ -1,13 +1,18 @@
 ---
 name: figure-drawing-line
-description: Use when inking or outlining a drawn figure, face or costume in SVG, or when every line has one stroke width, contours touch at tangents, curves are lumpy, kinked or symmetric "pillow" bulges, strokes end bluntly, or the silhouette does not read at thumbnail size.
+description: "Use when inking or outlining a drawn figure, face or costume in SVG, or when every line has one stroke width, contours touch at tangents, curves are lumpy, kinked or symmetric pillow bulges, strokes end bluntly, or the silhouette does not read at thumbnail size. 人物の線画、ペン入れの時。線の太さが一定、輪郭が接線で触れる、カーブがごつごつ、線の端が鈍い、小さくするとシルエットが読めない時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Figure drawing: line
 
 ## Overview
 
-**Weight tells form: heavy outside, heavy underneath, thin and tapering where a line ends freely.** The baseline used one stroke width everywhere. Its tangents and blunt ends flattened the figure.
+**Weight tells form: heavy outside, heavy underneath, thin and tapering where a line ends freely.** The baseline (a first attempt made without this skill) used one stroke width everywhere. Its tangents and blunt ends flattened the figure.
 
 ## Weights
 

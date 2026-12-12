@@ -1,6 +1,11 @@
 ---
 name: figure-drawing-turnaround
-description: Use when drawing a character model sheet, turnaround, 三面図 or 設定画 with two or more views of one figure in SVG, or when views drift in height, proportions or prop size, one-sided details swap sides, 3/4 views are invented by eye, or the back view is not the same body as the front.
+description: "Use when drawing a character model sheet, turnaround, 三面図 or 設定画 with two or more views of one figure in SVG, or when views drift in height, proportions or prop size, one-sided details swap sides, 3/4 views are invented by eye, or the back view is not the same body as the front. 設定画、三面図、複数方向の絵を一つの体から投影して描く時。ビューごとに背丈や小物がずれる、片側の細部が左右入れ替わる、背面が別人の時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Figure drawing: turnaround
@@ -12,7 +17,7 @@ description: Use when drawing a character model sheet, turnaround, 三面図 or 
 ## The tool
 
 ```bash
-python3 mannequin.py MODEL.json --views=0,-45,-90,-135,180 --out under.svg [--scale 60]
+python3 scripts/mannequin.py MODEL.json --views=0,-45,-90,-135,180 --out under.svg [--scale 60]
 # write --views=... with '=': a list starting with a minus sign is otherwise read as an option
 ```
 
@@ -29,7 +34,7 @@ python3 mannequin.py MODEL.json --views=0,-45,-90,-135,180 --out under.svg [--sc
 
 Facing screen-right in a sheet: 3/4 back looking away to the right = −135, profile = −90, 3/4 front = −45. Facing screen-left: 3/4 front = 45, profile = 90.
 
-**JSON fields:** `joints`, `limbs` with [half-width, half-depth] radii, `masses` with a tilt, `landmarks`, `support`, `plumb`. Start by copying `example-figure.json` (6.5 heads, weight on her right leg, left hand in the coat pocket).
+**JSON fields:** `joints`, `limbs` with [half-width, half-depth] radii, `masses` with a tilt, `landmarks`, `support`, `plumb`. Start by copying `scripts/example-figure.json` (6.5 heads, weight on her right leg, left hand in the coat pocket).
 
 **Output:**
 - every view on one ground line
@@ -38,7 +43,7 @@ Facing screen-right in a sheet: 3/4 back looking away to the right = −135, pro
 - a plumb line from the neck pit
 - a pose report: fix every `WARN` (plumb, tilt, support leg, arms, bones) before drawing
 
-Tests: `python3 -I -m unittest` in this folder.
+Tests: `python3 -I -m unittest discover -s scripts` in this folder.
 
 ## Procedure
 

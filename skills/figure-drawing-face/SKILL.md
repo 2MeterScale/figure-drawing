@@ -1,21 +1,26 @@
 ---
 name: figure-drawing-face
-description: Use when drawing a character's face, head or close-up bust in SVG, especially in 3/4 view, or when the face looks like realism forced into flat shapes, is not appealing (映えない), the jaw is long, pointed or pushed forward, the far eye is squeezed into the contour, the eyes are narrow, the cranium looks big and flat, the ear is misplaced, there is no neck, or hair is drawn as many strands.
+description: "Use when drawing a character's face, head or close-up bust in SVG, especially in 3/4 view, or when the face looks like realism forced into flat shapes, is not appealing (映えない), the jaw is long, pointed or pushed forward, the far eye is squeezed into the contour, the eyes are narrow, the cranium looks big and flat, the ear is misplaced, there is no neck, or hair is drawn as many strands. 顔、頭、バストアップ（特に 3/4）を SVG で描く時。写実の押し込み、顎が長い、奥の目が輪郭に潰れる、目が細い、耳の位置、首が無い、髪が毛筋の時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Figure drawing: face
 
 ## Overview
 
-**A hidden scaffold places the features. A visible design of few deliberate shapes shows them.** The baseline drew anatomy on flat fills, and a reviewer's verdict was that it read as realism forced into SVG (写実を無理やりSVGに押し込めた印象). Stylise first: simplify and exaggerate, then place.
+**A hidden scaffold places the features. A visible design of few deliberate shapes shows them.** The baseline (a first attempt made without this skill) drew anatomy on flat fills, and a client's verdict was that it read as realism forced into SVG (写実を無理やりSVGに押し込めた印象). Stylise first: simplify and exaggerate, then place.
 
 ## 0. Start from the worked example
 
-`face34.py` (this folder, stdlib) draws a designed 3/4 head facing screen-left at any head height; every proportion is a named constant in H (crown 0, chin 1). `face34-example.png` shows it at 300, 64 and 24 px.
+`scripts/face34.py` (stdlib only) draws a designed 3/4 head facing screen-left at any head height; every proportion is a named constant in H (crown 0, chin 1). `scripts/face34-example.png` shows it at 300, 64 and 24 px.
 
 ```bash
-python3 face34.py --head 300 --palette palette.json --out head.svg   # prints chin angle, marks, lower/middle face
-python3 -I -m unittest                                               # in this folder: 17 tests of the rules below
+python3 scripts/face34.py --head 300 --out head.svg                   # prints chin angle, marks, lower/middle face; --palette FILE.json to override the built-in palette
+python3 -I -m unittest discover -s scripts                           # in this folder: the tests of the rules below
 ```
 
 For a bust, call `face34.svg_group(head_px, palette, ox, oy, collar=False, ponytail=False)` with the projected crown at (ox, oy), and draw the body around it. Facing screen-right: mirror it, then move the one-sided details by the side map (figure-drawing-turnaround).
@@ -78,7 +83,7 @@ For a bust, call `face34.svg_group(head_px, palette, ox, oy, collar=False, ponyt
 
 **The eye.**
 - **Upper lid:** a long, low arc rising toward the outer third, thickest there, overhanging the iris on both sides.
-- **Open eyes:** w/h 1.8-2.2, the outer corner lifted 5-10°. 切れ長 (3:1) only when the brief asks for it (reviewers tended to reject narrow eyes).
+- **Open eyes:** w/h 1.8-2.2, the outer corner lifted 5-10°. 切れ長 (3:1) only when the brief asks for it (one client rejected narrow eyes, and reviewers tended to).
 - **Iris:** a tall ellipse 0.45-0.55 of the eye's width, with its top 15-25% under the lid.
 - **Highlight:** on the light side.
 

@@ -1,13 +1,18 @@
 ---
 name: figure-drawing-review
-description: Use when a drawn figure, bust or model sheet in SVG is about to be shown, reported as done, or compared with another version, or when render-and-fix rounds keep going without the drawing getting better, or a critique says only "looks off" or "stiff".
+description: "Use when a drawn figure, bust or model sheet in SVG is about to be shown, reported as done, or compared with another version, or when render-and-fix rounds keep going without the drawing getting better, or a critique says only looks off or stiff. 描いた人物を見せる前、完成と報告する前、版を比べる前の確認。直しを重ねても良くならない時、「変」「硬い」だけの批評の時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Figure drawing: review loop
 
 ## Overview
 
-**Measure, score against a fixed list, change one thing, keep it only if the score rises.** 2-3 render-critique rounds help (Chat2SVG, IntroSVG); vague critique is the bottleneck (Sorted). The baseline ran 6 rounds of "looks fine" and kept every fault in the table below.
+**Measure, score against a fixed list, change one thing, keep it only if the score rises.** 2-3 render-critique rounds help (Chat2SVG, IntroSVG); vague critique is the bottleneck (Sorted). The baseline (a first attempt made without this skill) ran 6 rounds of "looks fine" and kept every fault in the table below.
 
 ```
 NO FIGURE IS SHOWN WITHOUT ITS SCORE TABLE AND ITS ZOOMS
@@ -52,7 +57,7 @@ The bar is **10/12 with no 0**. A criterion scores 2 only when all of its checks
 
 ## Blind reviewer
 
-Give a fresh subagent the PNGs, the zooms, the brief and this table, but not the code. Use two judges and take the lower score, since a judge varies by up to 1.5 points (MengTo). To compare two versions, show one judge both, in random order.
+Give a fresh, independent reviewer (a sub-agent if your harness has them, otherwise a separate pass in a new context) the PNGs, the zooms, the brief and this table, but not the code. Use two judges and take the lower score, since a judge varies by up to 1.5 points (MengTo). To compare two versions, show one judge both, in random order.
 
 ## Common mistakes (observed baseline)
 

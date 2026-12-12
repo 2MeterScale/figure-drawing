@@ -1,13 +1,18 @@
 ---
 name: figure-drawing-gesture
-description: Use when posing a drawn human figure, bust or turnaround before its parts are drawn, or when a figure stands bolt upright, mirror-symmetric, with level shoulders and hips, straight vertical legs, both arms hanging straight, or a planned "weight on one leg" that does not show in the drawing.
+description: "Use when posing a drawn human figure, bust or turnaround before its parts are drawn, or when a figure stands bolt upright, mirror-symmetric, with level shoulders and hips, straight vertical legs, both arms hanging straight, or a planned weight on one leg that does not show in the drawing. 人物のポーズを決める時（重心、コントラポスト、左右非対称、肩と腰の傾き）。棒立ち、左右対称、腕がまっすぐ、体重移動が絵に出ていない時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Figure drawing: gesture
 
 ## Overview
 
-**Pose first, parts second.** Measuring first "tends to produce static, stiffened poses" (Hampton). The baseline planned "weight on one leg", then placed parts first and drew five bolt-upright mirror figures.
+**Pose first, parts second.** Measuring first "tends to produce static, stiffened poses" (Hampton). The baseline (a first attempt made without this skill) planned "weight on one leg", then placed parts first and drew five bolt-upright mirror figures.
 
 ## 1. Line of action
 
@@ -32,7 +37,7 @@ Head, rib cage, pelvis, spine, 2 arms, 2 legs. Draw each as one straight, C or S
 | Spine | a C or gentle S: pelvis shifts toward the supporting side, rib cage back over it |
 | Head | tilted 2-5° or turned; never dead level and frontal |
 
-Degree ranges are starting values (see SOURCES.md). Write the pose as joint points in the JSON format of figure-drawing-turnaround and run `mannequin.py`: it prints `WARN tilt`, `WARN plumb`, `WARN support leg`, `WARN arms` for exactly these faults.
+Degree ranges are starting values (see the entry skill's `references/sources.md`). Write the pose as joint points in the JSON format of figure-drawing-turnaround and run `mannequin.py`: it prints `WARN tilt`, `WARN plumb`, `WARN support leg`, `WARN arms` for exactly these faults.
 
 ## 3a. Arms: one does something
 

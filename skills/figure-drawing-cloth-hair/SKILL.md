@@ -1,13 +1,18 @@
 ---
 name: figure-drawing-cloth-hair
-description: Use when drawing clothes, coats, scarves, skirts, ponytails or long hair on a figure in SVG, or when cloth sticks out stiffly like a board, ignores gravity or wind, folds are parallel stripes, a hem is a ruler-straight line, or hair is many thin strand lines instead of masses.
+description: "Use when drawing clothes, coats, scarves, skirts, ponytails or long hair on a figure in SVG, or when cloth sticks out stiffly like a board, ignores gravity or wind, folds are parallel stripes, a hem is a ruler-straight line, or hair is many thin strand lines instead of masses. 服、コート、マフラー、スカート、ポニーテール、長い髪を描く時。布が板のように突き出る、重力や風が無い、しわが平行な縞、裾が定規の線、髪が毛筋の時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Figure drawing: cloth and hair
 
 ## Overview
 
-**Cloth hangs from anchors and falls under gravity. Wind bends it; it never stiffens it.** The baseline decided no anchor or force, so its scarf end stuck out horizontally like a board and its folds were parallel stripes.
+**Cloth hangs from anchors and falls under gravity. Wind bends it; it never stiffens it.** The baseline (a first attempt made without this skill) decided no anchor or force, so its scarf end stuck out horizontally like a board and its folds were parallel stripes.
 
 ## 1. Write first: anchors and forces
 

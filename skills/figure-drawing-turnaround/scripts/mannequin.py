@@ -463,7 +463,7 @@ def _parse_views(text):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("model", help="mannequin JSON (see example-figure.json)")
+    parser.add_argument("model", help="mannequin JSON (see example-figure.json beside this script)")
     parser.add_argument("--views", default=DEFAULT_VIEWS, help="view angles in degrees, e.g. 0,45,90,135,180")
     parser.add_argument("--out", required=True, help="output SVG path")
     parser.add_argument("--scale", type=float, default=DEFAULT_SCALE, help="pixels per head")

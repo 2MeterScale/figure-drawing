@@ -1,6 +1,6 @@
 # Third-party sources
 
-Nothing below is bundled. Ideas, rules and short factual values are restated in our own words and cited; the full list with page references is in `skills/figure-drawing/SOURCES.md`. No third-party images, palettes or long passages are included.
+Nothing below is bundled. Ideas, rules and short factual values are restated in our own words and cited; the full list with page references is in `skills/figure-drawing/references/sources.md`. No third-party images, palettes or long passages are included.
 
 ## Restated under a licence
 
@@ -21,5 +21,5 @@ Proko (Loomis and Richer proportions); lifedrawing.academy; Wikipedia ("Contrapp
 
 ## Assets
 
-- `figure-drawing-face/face34-example.png` is the output of our own `face34.py` with its built-in palette; no third-party artwork.
-- The palette file the test once read from an outside project was not carried over; `test_face34.py` uses the built-in `DEFAULT_PALETTE`.
+- `figure-drawing-face/scripts/face34-example.png` is the output of our own `face34.py` with its built-in palette; no third-party artwork.
+- The palette file the test once read from an outside project was not carried over; `scripts/test_face34.py` uses the built-in `DEFAULT_PALETTE`.

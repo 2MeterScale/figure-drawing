@@ -1,6 +1,11 @@
 ---
 name: figure-drawing-pixel
-description: Use when turning a drawn character (SVG rough, bust, face, full figure) into pixel art (ドット絵, text-grid sprites, ドット打ち), or when a pixel character has a mysterious black blob, an ear that reads as a ring or sits on the cheek, too many skin tones, a closed dark outline, a muddy shade plane on the neck, or looks like a downscaled illustration instead of drawn pixels.
+description: "Use when turning a drawn character (SVG rough, bust, face, full figure) into pixel art (ドット絵, text-grid sprites, ドット打ち), or when a pixel character has a mysterious black blob, an ear that reads as a ring or sits on the cheek, too many skin tones, a closed dark outline, a muddy shade plane on the neck, or looks like a downscaled illustration instead of drawn pixels. 描いた人物をドット絵に起こす時。黒い塊、輪っかの耳、肌の色数過多、閉じた輪郭、首のくすんだ影、縮小した絵に見える時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Pixel character (ドット打ち)
@@ -14,8 +19,8 @@ Pixels are **drawn again**, not downscaled. A rasterised SVG keeps every curve a
 1. **Palette from the shot's light** (before any pixel). Character colours = line, shade, skin, light (paper white), hair, one accent. Close shot ≤ 6, figure ≤ 40 px tall ≤ 5. The shade is the scene's ambient colour (overcast sea → the sea's blue-grey), not a darker, redder skin. Skin is one flat tone; form comes from shade shapes, not ramps.
 2. **Head size from the storyboard's shot size** (UP, BS ...); the reference game's dialogue portraits put the head at ≈ 40 % of frame height. Never add pixels to fix a read; fix the shape. If the budget forces a choice, the shade colour may double as a costume colour (one ramp shared by the whole shot), never the line colour.
 3. **Underlay only.** Rasterise the approved SVG rough (figure-drawing) at 1× as a guide layer. Then place every feature by hand at 1×, by the rules below. Never ship the raster.
-4. **Render after every pass** (gaps between shapes only show in the image). **Check:** `python3 -I pixelcheck.py SPRITE.txt --palette palette.json [--allow x,y,w,h]` (allow boxes = pupils only). Exit 0 required.
-5. **Look at 1× and ×6**, beside the reference grammar, then REQUIRED SUB-SKILL: figure-drawing-review.
+4. **Render after every pass** (gaps between shapes only show in the image). **Check:** `python3 -I scripts/pixelcheck.py SPRITE.txt --palette palette.json [--allow x,y,w,h]` (allow boxes = pupils only). Exit 0 required. `SPRITE.txt` is a text grid, one character per pixel (`.` = transparent); `palette.json` maps each character to `#rrggbb`, e.g. `{"k": "#112233", "s": "#e8c8a8"}`; the darkest colour is taken as the line colour.
+5. **Look at 1× and ×6**, beside the reference grammar, then run figure-drawing-review.
 
 ## Rules by part
 
@@ -41,7 +46,7 @@ If the budget makes the shade double as a dark costume colour, the costume gets 
 
 ## Light
 
-One light per shot, as decided on the storyboard. Pixel shade shapes follow it: overcast top light → shade under the bangs, under the jaw, inside the ear, under the scarf; nothing else. Shade is a **shape on the plane that faces away from the light** (a 2–4 px band on the neck under the jaw, width measured perpendicular to the jaw, not straight down, a 2–3 px band following the bang tips), never a 1-px shade-colour rim along an outline: a rim reads as backlight (blind review, v2: 「逆光に見える」). A "lighting pass" after the pixels are drawn may only move these shapes, never add a new tone.
+One light per shot, as decided on the storyboard. Pixel shade shapes follow it: overcast top light → shade under the bangs, under the jaw, inside the ear, under the scarf; nothing else. Shade is a **shape on the plane that faces away from the light** (a 2–4 px band on the neck under the jaw, width measured perpendicular to the jaw, not straight down, a 2–3 px band following the bang tips), never a 1-px shade-colour rim along an outline: a rim reads as backlight (a blind reviewer said 「逆光に見える」, "looks backlit"). A "lighting pass" after the pixels are drawn may only move these shapes, never add a new tone.
 
 ## Common mistakes
 
@@ -52,9 +57,9 @@ One light per shot, as decided on the storyboard. Pixel shade shapes follow it: 
 | Ring ear floating on the cheek | filled skin shape framed by hair, face skill's ear position |
 | 3 skin tones + blush + mole | flat skin, shade from the scene colour |
 | Lighting pass adds a neck plane | one narrow band under the jaw |
-| Flat lash over a deep bowl (the eye reads as a semicircle); a square iris fully visible below a flat lash | almond lid, oval iris tucked under the lash (a reviewer read the right eye as wrong) |
+| Flat lash over a deep bowl (the eye reads as a semicircle); a square iris fully visible below a flat lash | almond lid, oval iris tucked under the lash (a client said the right eye's shape looked wrong: 「右目の形が変」) |
 | More pixels to make a part read | redesign the shape at the same size |
-| Fewer colours but the face went empty (a reduced version lost a blind A/B to the fuller one) | the budget removes tones, not information: keep the jaw shadow, the ear's helix line, a readable nose and the cheek hatch |
+| Fewer colours but the face went empty (a reduced version lost a blind A/B to the fuller one, 7 vs 9) | the budget removes tones, not information: keep the jaw shadow, the ear's helix line, a readable nose and the cheek hatch |
 | One dithered band (collar) in an otherwise flat picture | no dithering, or the same texture used consistently |
 
 ## Sources

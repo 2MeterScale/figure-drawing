@@ -1,6 +1,6 @@
 # Where the figure-drawing numbers come from
 
-Every source below is a published book, page or paper; none is bundled. "via method" and "search" in the notes mark which sources were found by reading about drawing method versus searching for existing drawing skills.
+Read 2026-11-11/12. Every source below is a published book, page or paper; none is bundled. "via method" and "search" mark which sources were found by reading about drawing method versus searching for existing drawing skills (the research notes behind them are not shipped).
 
 Anything marked **inference** in a skill is a starting value chosen here, not a measured or published number.
 
@@ -58,13 +58,13 @@ Ideas and rules restated (no code copied, no scripts run):
 
 ## Capcom 「あやしい美術解剖図」 (14 public pages, 2017)
 
-Read via the Internet Archive snapshot of game.capcom.com/cfn/sfv/column/131606, see the pixel-motion skills' SOURCES.md. Points used:
+Read via the Internet Archive snapshot of game.capcom.com/cfn/sfv/column/131606, the same page also feeds the pixel-motion family's notes. Points used:
 - the waist cross-section is a rectangle with cut corners
 - the ankle is not thin
 - the elbow at the waist, the wrist at the crotch
 - the shoulders rise above the chin only when the head drops, the arm lifts or the shoulder comes forward
 
-## Face stylisation (after a reviewer found the first faces read as realism forced into SVG)
+## Face stylisation (searched 2026-11-12, after a reviewer found the first faces read as realism forced into SVG)
 
 - **21-draw, "Stylizing a character's face" (Randy Bishop):** stylisation = simplification + exaggeration; features as storytelling tools. https://www.21-draw.com/stylizing-a-characters-face/
 - **Blender Studio, "Sprite Fright: the illusion of simplicity":** "Simplexity"; no fragile or thin elements; one highlight in the eyes; "go for complex shapes that appear simple".
@@ -90,10 +90,10 @@ Read via the Internet Archive snapshot of game.capcom.com/cfn/sfv/column/131606,
 - Hand width 0.4 × length is **inference**.
 - The outer calf peaking higher and the inner ankle bone sitting higher come from standard anatomy, not from a fetched source.
 - The silhouette test is common practice, not from a primary source.
-- No paper drives SVG figures from joint coordinates. The mannequin step is **inference**.
+- No paper drives SVG figures from joint coordinates. The mannequin step is **inference** (method §5).
 - Harunobu-specific face descriptions were found only on dealer and gallery pages ("simply drawn oval faces", "doll-like"). They were not used as rules.
 
-## Pixel grammar (figure-drawing-pixel)
+## Pixel grammar (figure-drawing-pixel), read 2026-11-12
 
 - 『都市伝説解体センター』 (墓場文庫 / 集英社ゲームズ), developer interview: Game*Spark 2024-08-06, https://www.gamespark.jp/article/2024/08/06/143892.html . Quotes: 「ドット絵は色数を絞れば絞るほど強くなる」「解像度も低ければ低いほど強い」「絞った色数で表現できる範囲と低解像度のラインぎりぎり」.
 - In-game screenshots on that page, studied for grammar only (not traced, palette not copied). Measured by quantising portrait crops: ~4 character colours (dark navy line, scene mid blue as the only shade, flat paper skin, white) + a red accent; darkest colour only as 1-2 px lines and lashes; ears filled skin framed by hair with one mid-tone mark; portrait head about 40 % of frame height.

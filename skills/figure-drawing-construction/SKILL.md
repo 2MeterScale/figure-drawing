@@ -1,13 +1,18 @@
 ---
 name: figure-drawing-construction
-description: Use when building or fixing the body of a drawn human figure (proportions, torso, limbs, hands, feet) in SVG, or when limbs are constant-width tubes with no elbows, knees, wrists or ankles, hands are paddles (しゃもじ) with no wrist or thumb, boots are flat planks, shoulders or sleeve caps are bumpy, or a torso or coat is a rectangle with level shoulders.
+description: "Use when building or fixing the body of a drawn human figure (proportions, torso, limbs, hands, feet) in SVG, or when limbs are constant-width tubes with no elbows, knees, wrists or ankles, hands are paddles (しゃもじ) with no wrist or thumb, boots are flat planks, shoulders or sleeve caps are bumpy, or a torso or coat is a rectangle with level shoulders. 人体の比率、胴、手足、手、足を組む時。手足が筒、手がしゃもじ、靴が板、肩や袖山がぼこぼこ、胴やコートが箱の時。"
+license: MIT
+compatibility: "Needs Python 3 (standard library only) to run the checking scripts; an SVG renderer (rsvg-convert, resvg, a headless browser) for the review loop. Works in any agent that reads Agent Skills."
+metadata:
+  family: figure-drawing
+  version: "1.0"
 ---
 
 # Figure drawing: construction
 
 ## Overview
 
-**Masses first, then tapered limbs between real joints.** The baseline drew outlines with no forms under them, which gave tube limbs, paddle hands, wedge feet and a box torso.
+**Masses first, then tapered limbs between real joints.** The baseline (a first attempt made without this skill) drew outlines with no forms under them, which gave tube limbs, paddle hands, wedge feet and a box torso.
 
 ## Proportions (female)
 
@@ -27,7 +32,7 @@ Values are in heads down from the crown, on an 8-head figure.
 
 **Other head counts N (inference).** The head stays 1 H. Multiply every distance below the chin by (N − 1)/7, and the widths too.
 
-At 6.5 heads (`example-figure.json`, heights from the sole): nipples 4.71, navel 3.93, crotch 3.14, knees 1.70; shoulders 1.4 H wide, hips 1.27 H.
+At 6.5 heads (`scripts/example-figure.json` in figure-drawing-turnaround, heights from the sole): nipples 4.71, navel 3.93, crotch 3.14, knees 1.70; shoulders 1.4 H wide, hips 1.27 H.
 
 ## Masses
 
