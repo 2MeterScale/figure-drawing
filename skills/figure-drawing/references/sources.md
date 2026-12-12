@@ -90,7 +90,7 @@ Read via the Internet Archive snapshot of game.capcom.com/cfn/sfv/column/131606,
 - Hand width 0.4 × length is **inference**.
 - The outer calf peaking higher and the inner ankle bone sitting higher come from standard anatomy, not from a fetched source.
 - The silhouette test is common practice, not from a primary source.
-- No paper drives SVG figures from joint coordinates. The mannequin step is **inference** (method §5).
+- No paper drives SVG figures from joint coordinates. The mannequin step is **inference**.
 - Harunobu-specific face descriptions were found only on dealer and gallery pages ("simply drawn oval faces", "doll-like"). They were not used as rules.
 
 ## Pixel grammar (figure-drawing-pixel), read 2026-11-12

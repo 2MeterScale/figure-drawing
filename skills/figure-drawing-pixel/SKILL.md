@@ -17,7 +17,7 @@ Pixels are **drawn again**, not downscaled. A rasterised SVG keeps every curve a
 ## Order of work
 
 1. **Palette from the shot's light** (before any pixel). Character colours = line, shade, skin, light (paper white), hair, one accent. Close shot ≤ 6, figure ≤ 40 px tall ≤ 5. The shade is the scene's ambient colour (overcast sea → the sea's blue-grey), not a darker, redder skin. Skin is one flat tone; form comes from shade shapes, not ramps.
-2. **Head size from the storyboard's shot size** (UP, BS ...); the reference game's dialogue portraits put the head at ≈ 40 % of frame height. Never add pixels to fix a read; fix the shape. If the budget forces a choice, the shade colour may double as a costume colour (one ramp shared by the whole shot), never the line colour.
+2. **Head size from the shot size (close-up, bust shot ...), or the framing you choose if there is no storyboard**; the reference game's dialogue portraits put the head at ≈ 40 % of frame height. Never add pixels to fix a read; fix the shape. If the budget forces a choice, the shade colour may double as a costume colour (one ramp shared by the whole shot), never the line colour.
 3. **Underlay only.** Rasterise the approved SVG rough (figure-drawing) at 1× as a guide layer. Then place every feature by hand at 1×, by the rules below. Never ship the raster.
 4. **Render after every pass** (gaps between shapes only show in the image). **Check:** `python3 -I scripts/pixelcheck.py SPRITE.txt --palette palette.json [--allow x,y,w,h]` (allow boxes = pupils only). Exit 0 required. `SPRITE.txt` is a text grid, one character per pixel (`.` = transparent); `palette.json` maps each character to `#rrggbb`, e.g. `{"k": "#112233", "s": "#e8c8a8"}`; the darkest colour is taken as the line colour.
 5. **Look at 1× and ×6**, beside the reference grammar, then run figure-drawing-review.
@@ -46,7 +46,7 @@ If the budget makes the shade double as a dark costume colour, the costume gets 
 
 ## Light
 
-One light per shot, as decided on the storyboard. Pixel shade shapes follow it: overcast top light → shade under the bangs, under the jaw, inside the ear, under the scarf; nothing else. Shade is a **shape on the plane that faces away from the light** (a 2–4 px band on the neck under the jaw, width measured perpendicular to the jaw, not straight down, a 2–3 px band following the bang tips), never a 1-px shade-colour rim along an outline: a rim reads as backlight (a blind reviewer said 「逆光に見える」, "looks backlit"). A "lighting pass" after the pixels are drawn may only move these shapes, never add a new tone.
+One light per shot, as decided with the framing (one light per picture). Pixel shade shapes follow it: overcast top light → shade under the bangs, under the jaw, inside the ear, under the scarf; nothing else. Shade is a **shape on the plane that faces away from the light** (a 2–4 px band on the neck under the jaw, width measured perpendicular to the jaw, not straight down, a 2–3 px band following the bang tips), never a 1-px shade-colour rim along an outline: a rim reads as backlight (a blind reviewer said 「逆光に見える」, "looks backlit"). A "lighting pass" after the pixels are drawn may only move these shapes, never add a new tone.
 
 ## Common mistakes
 

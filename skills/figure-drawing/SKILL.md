@@ -70,6 +70,8 @@ How to do the steps in your harness (sub-agents for the blind review, running sc
 | inference | A number chosen by the authors as a starting value, not a published measurement |
 | blind reviewer | A judge who sees only images, the brief and the score table, never the code or earlier rounds |
 | baseline | See Overview: the first attempt made without these skills |
+| department | One `figure-drawing-*` skill that owns one concern (gesture, construction, turnaround, face, cloth-hair, line, pixel, review) |
+| storyboard, shot size (UP, BS) | If the character appears in a storyboarded work: the planned framing of a shot (UP = close-up, BS = bust shot). Without one, choose the framing yourself and keep one light direction per picture |
 | 映える | "Looks good as a designed drawing": appealing, not just correct |
 | ドット絵 / ドット打ち | Pixel art / placing pixels one by one by hand |
 | しゃもじ | "Rice paddle": a hand that is a flat paddle with no wrist or thumb |
